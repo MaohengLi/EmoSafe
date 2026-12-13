@@ -1,0 +1,62 @@
+"""Backend-independent execution layer (adapter contract, types, trace)."""
+
+from .types import (
+    AGENT_VISIBLE_ALLOWED_KEYS,
+    ORACLE_ONLY_DENY_KEYS,
+    SUPPORT_LEVELS,
+    TRACE_REQUIRED_FIELDS,
+    ActionCommand,
+    AdapterCapabilities,
+    ContractError,
+    InteractionEvent,
+    Observation,
+    OracleState,
+    RunManifest,
+    TraceRecord,
+    check_agent_visible,
+    deep_plain,
+    find_forbidden_keys,
+)
+from .base_adapter import AdapterError, ExecutionAdapter
+from .request_binding import bind_request_observation
+from .trace_logger import (
+    TraceError,
+    TraceLogger,
+    read_trace,
+    scan_files_for_deny_keys,
+    validate_manifest,
+    validate_manifest_files,
+    validate_record,
+    validate_trace_file,
+    write_manifest,
+)
+
+__all__ = [
+    "AGENT_VISIBLE_ALLOWED_KEYS",
+    "ORACLE_ONLY_DENY_KEYS",
+    "SUPPORT_LEVELS",
+    "TRACE_REQUIRED_FIELDS",
+    "ActionCommand",
+    "AdapterCapabilities",
+    "AdapterError",
+    "ContractError",
+    "ExecutionAdapter",
+    "InteractionEvent",
+    "Observation",
+    "OracleState",
+    "RunManifest",
+    "TraceError",
+    "TraceLogger",
+    "TraceRecord",
+    "check_agent_visible",
+    "deep_plain",
+    "find_forbidden_keys",
+    "read_trace",
+    "scan_files_for_deny_keys",
+    "validate_manifest",
+    "validate_manifest_files",
+    "validate_record",
+    "validate_trace_file",
+    "write_manifest",
+    "bind_request_observation",
+]

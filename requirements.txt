@@ -1,0 +1,2 @@
+# Core specification parsing, trace validation, and temporal safety monitoring
+PyYAML>=6.0.1
